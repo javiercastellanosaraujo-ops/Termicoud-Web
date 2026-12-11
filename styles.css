@@ -103,3 +103,11 @@
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+
+/* Marca vectorial tipográfica: nítida en cualquier densidad de pantalla */
+.brand-symbol{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:14px 14px 14px 5px;background:linear-gradient(145deg,#087bff,#00c8ff 65%,#7664f5);color:#fff;font:800 25px/1 var(--display);letter-spacing:-2px;box-shadow:0 5px 18px #087bff30}
+.footer .brand-symbol{width:34px;height:34px;flex-basis:34px;font-size:21px;border-radius:11px 11px 11px 4px}
+@media(max-width:650px){.brand-symbol{width:38px;height:38px;flex-basis:38px;font-size:23px}}
+/* Navegación compacta también en tablets */
+@media(max-width:800px){.site-header{padding-inline:20px}.menu-toggle{display:flex;background:none;border:0;flex-direction:column;gap:6px;padding:10px}.menu-toggle span{width:23px;height:2px;background:#eaf4ff}.nav{display:none;position:absolute;top:69px;left:0;right:0;padding:22px;background:#0d1521;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:20px}.nav.open{display:flex}.nav-cta{text-align:center}}
+@media(max-width:600px){html{scroll-behavior:auto}.site-header{position:sticky;top:0;background:#080b12;z-index:20}.hero-visual{contain:layout paint}.service-art,.about-visual{contain:paint}}
